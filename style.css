@@ -1,0 +1,267 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+  background: #0f0f0f;
+  color: #fff;
+  animation: fadeIn 0.6s ease;
+}
+
+/* ANIMAÇÃO ENTRADA */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* LOGIN */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: #1a1a1a;
+  padding: 30px;
+  border-radius: 15px;
+  width: 320px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+  animation: fadeIn 0.5s ease;
+}
+
+/* LOGO */
+.logo {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.logo span {
+  color: #d4af37;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #aaa;
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #222;
+  background: #0f0f0f;
+  color: #fff;
+  transition: 0.3s;
+}
+
+input:focus, select:focus {
+  border-color: #d4af37;
+  outline: none;
+}
+
+/* BOTÕES */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #d4af37;
+  color: #000;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* HOVER */
+button:hover {
+  background: #b8962e;
+  transform: translateY(-2px);
+}
+
+/* CLICK */
+button:active {
+  transform: scale(0.96);
+}
+
+/* LINKS */
+.info {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.info a {
+  color: #d4af37;
+  text-decoration: none;
+}
+
+/* APP */
+.app {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* TOPBAR */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.topbar button {
+  width: auto;
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 20px;
+}
+
+/* CARDS */
+.card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #222;
+  transition: 0.3s;
+}
+
+/* HOVER CARD */
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* BOTÕES SECUNDÁRIOS */
+.botoes {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.botoes button {
+  flex: 1;
+}
+
+/* CALENDÁRIO */
+.dias {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.dia {
+  background: #0f0f0f;
+  padding: 12px;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.dia:hover {
+  background: #d4af37;
+  color: #000;
+}
+
+.dia.ocupado {
+  background: #2a1f1f;
+  color: #ff6b6b;
+}
+
+/* HORÁRIOS */
+.horarios-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.horario {
+  background: #0f0f0f;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 1px solid #222;
+  transition: 0.2s;
+}
+
+.horario:hover {
+  background: #d4af37;
+  color: #000;
+}
+
+.horario.selecionado {
+  background: #d4af37;
+  color: #000;
+}
+
+.horario.ocupado {
+  background: #2a1f1f;
+  color: #ff6b6b;
+  cursor: not-allowed;
+}
+
+/* PREÇO */
+.preco {
+  color: #d4af37;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+/* LISTA */
+ul {
+  list-style: none;
+}
+
+li {
+  background: #0f0f0f;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* BOTÃO CANCELAR */
+li button {
+  margin-top: 8px;
+  background: #ff4d4d;
+  color: #fff;
+}
+
+/* TOAST */
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #d4af37;
+  color: #000;
+  padding: 12px 20px;
+  border-radius: 10px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.4s;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* LOADING BOTÃO */
+button.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}

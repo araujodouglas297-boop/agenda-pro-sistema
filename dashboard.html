@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>AgendaPro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<script>
+  if (!localStorage.getItem("auth")) {
+    window.location.href = "index.html";
+  }
+</script>
+
+<div class="app">
+
+  <div class="topbar">
+    <h2 class="logo">Agenda<span>Pro</span></h2>
+    <button onclick="logout()">Sair</button>
+  </div>
+
+  <div class="card">
+    <h3 id="mes"></h3>
+    <div id="dias" class="dias"></div>
+  </div>
+
+  <!-- FATURAMENTO (CONTROLADO VIA JS) -->
+  <div id="cardFaturamento" class="card">
+    <h3>💰 Faturamento</h3>
+    <p id="faturamentoTotal">R$ 0</p>
+  </div>
+
+  <div class="card agendamento">
+    <h3>Agendar</h3>
+
+    <input type="text" id="nome" placeholder="Nome (admin)">
+
+    <select id="servico">
+      <option value="">Serviço</option>
+      <option>Corte</option>
+      <option>Barba</option>
+      <option>Sobrancelha</option>
+      <option>Corte + Barba</option>
+      <option>Completo</option>
+    </select>
+
+    <select id="profissional">
+      <option value="">Profissional</option>
+      <option>Douglas</option>
+      <option>Rafael</option>
+    </select>
+
+    <p id="precoServico" class="preco"></p>
+
+    <input type="date" id="data">
+
+    <div id="horarios" class="horarios-grid"></div>
+
+    <button id="btnAgendar" onclick="agendar()">Agendar</button>
+  </div>
+
+  <div class="botoes">
+    <button onclick="verTodos()">Ver todos</button>
+    <button onclick="limparFiltro()">Filtrar</button>
+  </div>
+
+  <div class="card">
+    <h3>Agendamentos</h3>
+    <ul id="lista"></ul>
+  </div>
+
+</div>
+
+<div id="toast" class="toast">Agendamento realizado com sucesso!</div>
+
+<script src="script.js"></script>
+</body>
+</html>
